@@ -1,0 +1,233 @@
+/* ---------------------------
+   الخطوط العامة والخلفية
+--------------------------- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-size: 22px; /* تكبير الخط العام */
+    background-image: url('/Users/reemalbogami/Desktop/html/background.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* ---------------------------
+   الشريط العلوي
+--------------------------- */
+.navbar {
+    background: #ffffff;
+    padding: 35px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    border-bottom: 2px solid #ddd;
+}
+
+.nav-link,
+.dropbtn {
+    background: #adf3cb;
+    padding: 14px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    color: #6ba8a0;
+    cursor: pointer;
+    border: none;
+    font-size: 20px; /* تكبير نص الأزرار */
+}
+
+/* ---------------------------
+   Dropdown
+--------------------------- */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: #ffffff;
+    min-width: 200px;
+    box-shadow: 0 4px 10px #0002;
+    border-radius: 8px;
+    padding: 10px 0;
+    z-index: 20;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 12px;
+    font-size: 20px;
+}
+
+/* ---------------------------
+   العناوين
+--------------------------- */
+header {
+    background: linear-gradient(to right, #b7e8d5, #a8d3be);
+    color: rgb(4, 28, 50);
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 40px; /* تكبير عنوان الصفحة */
+}
+
+/* ---------------------------
+   أقسام المحتوى
+--------------------------- */
+.content-section {
+    display: none;
+    padding: 25px;
+    margin: 30px;
+    font-size: 22px; /* تكبير النص داخل الأقسام */
+}
+
+#home {
+    display: block;
+}
+
+/* استثناء خلفية بعض الأقسام */
+#drag-drop,
+#who-am-i,
+#health,
+#home,
+#about-us,
+#goals {
+    background: #92e1c8a1;
+    padding: 25px;
+    border-radius: 12px;
+    margin: 25px;
+}
+
+/* ---------------------------
+   الصور العامة
+--------------------------- */
+.section-image {
+    width: 300px; /* تكبير الصور */
+    display: block;
+    margin: 25px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #0003;
+}
+
+/* ---------------------------
+   السحب والإفلات
+--------------------------- */
+.draggable-item {
+    width: 150px; /* تكبير صور السحب */
+    height: 150px;
+    object-fit: contain;
+    margin: 12px;
+    cursor: grab;
+}
+
+.drop-target {
+    margin-top: 25px;
+    padding: 25px;
+    border: 2px dashed #666;
+    border-radius: 12px;
+    text-align: center;
+    min-height: 150px; /* تكبير مساحة الإفلات */
+    background: #fafafa;
+    font-size: 22px;
+}
+
+/* ---------------------------
+   بوكسات أعضاء الجسم + أجهزة الجسم
+--------------------------- */
+.organ-box {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 22px 22px 28px;
+    min-height: 230px; /* تكبير الحجم */
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(11,38,66,0.06);
+    background: rgba(255,255,255,0.85);
+    color: #1b1b1b;
+    margin: 30px;
+}
+
+.organ-box h2 {
+    margin: 0 0 8px;
+    font-size: 42px; /* تكبير العنوان */
+    font-weight: 700;
+}
+
+.organ-box p {
+    margin: 0;
+    font-size: 30px; /* تكبير النص */
+    color: #10243a;
+}
+
+/* ---------------------------
+   الفريم ثلاثي الأبعاد
+--------------------------- */
+model-viewer {
+    width: 100%;
+    max-width: 1000px; /* تكبير حجم الفريم */
+    height: 500px; /* تكبير الارتفاع */
+    margin: 25px auto;
+    display: block;
+}
+
+/* ---------------------------
+   اختيارات الصور (من أنا؟)
+--------------------------- */
+.image-choices img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    cursor: pointer;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+/* نتائج الأسئلة */
+#quizResult {
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* ---------------------------
+   صفحة الأهداف
+--------------------------- */
+.goal-box h3 {
+    font-size: 26px;
+}
+
+.goal-box p {
+    font-size: 20px;
+}
+
+/* ---------------------------
+   الفوتر
+--------------------------- */
+footer {
+    text-align: center;
+    padding: 20px;
+    background:#b7e8d5;
+    margin-top: 35px;
+    font-size: 20px;
+}
+.sketchfab-embed-wrapper iframe {
+    width: 100%;
+    max-width: 900px; /* تكبير العرض */
+    height: 600px; /* تكبير الارتفاع */
+    border-radius: 12px;
+    margin: 20px auto;
+    display: block;
+}
